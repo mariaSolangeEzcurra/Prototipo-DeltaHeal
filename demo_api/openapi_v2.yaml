@@ -56,7 +56,7 @@ paths:
         type: integer
     get:
       operationId: getPet
-      summary: Obtiene una mascota
+      summary: Obtener una mascota por su identificador (demo feria)
       responses:
         '200':
           description: Mascota
